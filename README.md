@@ -8,6 +8,29 @@ Imagine you've just landed a role as a junior software engineer at MusicTech Inn
 <br />
 You're tasked with creating a Song class that not only represents individual songs with attributes like name, artist, and genre but also maintains global insights. For example, your class will keep track of the total number of songs, list all unique artists and genres, and even count how many songs belong to each genre and artist. This functionality is critical for features like personalized recommendations and data analytics.
 
+## Implemented functionality
+
+The `Song` class in `lib/song.py` stores each song's name, artist, and genre. It also tracks the total number of songs, unique artists and genres, and per-artist and per-genre song counts.
+
+Create a song with `Song(name, artist, genre)`. For example:
+
+```python
+from lib.song import Song
+
+song = Song("99 Problems", "Jay Z", "Rap")
+print(song)  # 99 Problems by Jay Z (Rap)
+```
+
+Run the focused test suite with:
+
+```bash
+pytest -q lib/testing/song_test.py
+```
+
+Example output from creating songs and inspecting the library statistics:
+
+![Song library example output](docs/song-library-screenshot.png)
+
 ## Tools & Resources
 
 * [GitHub Repo](https://github.com/learn-co-curriculum/python-music-library-system-lab)
@@ -28,7 +51,8 @@ Before we begin coding, let's complete the initial setup for this lesson:
   * Clone the forked repository to your local machine.
 * Open and Run File
   * Open the project in VSCode.
-  * Run npm install to install all necessary dependencies.
+  * Install the Python dependencies with `pipenv install`.
+  * Run the tests with `pipenv run pytest -q lib/testing/song_test.py`.
 
 ### Task 1: Define the Problem
 
